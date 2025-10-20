@@ -1,0 +1,306 @@
+.hot-hero {
+    background: linear-gradient(135deg, #FF6B6B, #ff4757);
+    color: white;
+    padding: 8rem 0 4rem;
+    margin-top: 80px;
+    text-align: center;
+}
+
+.countdown-timer {
+    background: rgba(255,255,255,0.2);
+    padding: 1rem;
+    border-radius: 10px;
+    margin: 2rem auto;
+    max-width: 400px;
+}
+
+.timer-numbers {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.timer-unit {
+    text-align: center;
+}
+
+.timer-label {
+    font-size: 0.8rem;
+    opacity: 0.9;
+}
+
+.hot-tours-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.hot-tour-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    position: relative;
+    transition: transform 0.3s ease;
+}
+
+.hot-tour-card:hover {
+    transform: translateY(-5px);
+}
+
+.hot-badge {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: #ff4757;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    z-index: 2;
+}
+
+.tour-comparison {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 1rem 0;
+    padding: 1rem;
+    background: #fff9f9;
+    border-radius: 10px;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #999;
+    font-size: 1.1rem;
+}
+
+.new-price {
+    color: #ff4757;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.savings {
+    background: #ff4757;
+    color: white;
+    padding: 0.3rem 0.8rem;
+    border-radius: 15px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.urgency-banner {
+    background: #fff9f9;
+    border-left: 4px solid #ff4757;
+    padding: 1rem;
+    margin: 1rem 0;
+    border-radius: 0 10px 10px 0;
+}
+
+.urgency-banner h3 {
+    margin: 0 0 0.5rem 0;
+    color: #ff4757;
+}
+
+.hot-tour-card .btn-primary {
+    background: #ff4757;
+    border: none;
+}
+
+.hot-tour-card .btn-primary:hover {
+    background: #ff2e43;
+}
+
+@media (max-width: 768px) {
+    .hot-tours-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .tour-comparison {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+    
+    .hot-hero {
+        padding: 6rem 0 3rem;
+    }
+    
+    .timer-numbers {
+        font-size: 1.5rem;
+    }
+}
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 10000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.7);
+    backdrop-filter: blur(5px);
+}
+
+.modal-content {
+    background: white;
+    margin: 5% auto;
+    padding: 0;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 500px;
+    position: relative;
+    animation: modalSlideIn 0.3s ease;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+
+.modal-header {
+    background: linear-gradient(135deg, #FF6B6B, #ff4757);
+    color: white !important;
+    padding: 2rem;
+    border-radius: 20px 20px 0 0;
+    text-align: center;
+}
+
+.modal-header h3 {
+    color: white !important;
+    margin: 0;
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+}
+
+.modal-tour-price {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: white !important;
+    margin: 0.5rem 0;
+}
+
+.modal-body {
+    padding: 2rem;
+}
+
+.modal-close {
+    position: absolute;
+    top: 1rem;
+    right: 1.5rem;
+    font-size: 2rem;
+    color: white;
+    cursor: pointer;
+    background: none;
+    border: none;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.booking-form .form-group {
+    margin-bottom: 1.5rem;
+}
+
+.booking-form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.booking-form input,
+.booking-form select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.booking-form input:focus,
+.booking-form select:focus {
+    border-color: #ff4757;
+    outline: none;
+}
+
+.booking-summary {
+    background: #fff9f9;
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin: 1.5rem 0;
+    border-left: 4px solid #ff4757;
+}
+
+.booking-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.booking-detail {
+    text-align: center;
+    padding: 1rem;
+    background: white;
+    border-radius: 8px;
+}
+
+.booking-detail .label {
+    font-size: 0.8rem;
+    color: #666;
+    margin-bottom: 0.3rem;
+}
+
+.booking-detail .value {
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.booking-total {
+    text-align: center;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #ff4757;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-color);
+}
+
+@keyframes modalSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-50px) scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.booking-success {
+    text-align: center;
+    padding: 3rem 2rem;
+}
+
+.booking-success-icon {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.booking-success h3 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.hot-tour-card .btn-primary {
+    background: #ff4757;
+    border: none;
+}
+
+.hot-tour-card .btn-primary:hover {
+    background: #ff2e43;
+}

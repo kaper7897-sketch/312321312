@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Блог путешественника</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="blog.css">
+</head>
+<body>
+    <header class="header">
+    <nav class="nav">
+        <div class="nav-brand">
+            <div class="logo">🌍</div>
+            <span class="brand-name">Путешествия мечты</span>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link">Главная</a></li>
+            <li><a href="individual-tours.html" class="nav-link">Индив. туры</a></li>
+            <li><a href="group-tours.html" class="nav-link">Групп. туры</a></li>
+            <li><a href="hot-tours.html" class="nav-link">Горящие</a></li>
+            <li><a href="premium.html" class="nav-link">Премиум</a></li>
+            <li><a href="visa.html" class="nav-link">Виза</a></li>
+            <li><a href="blog.html" class="nav-link">Блог</a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+</header>
+
+    <section class="blog-hero">
+        <div class="container">
+            <div class="blog-hero-content">
+                <h1 class="blog-hero-title">Блог путешественника</h1>
+                <p class="blog-hero-subtitle">Советы, истории и вдохновение для ваших следующих приключений</p>
+                <div class="blog-search">
+                    <input type="text" placeholder="Поиск по блогу..." class="search-input">
+                    <button class="search-btn">Найти</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-post">
+        <div class="container">
+            <div class="featured-content">
+                <div class="featured-text">
+                    <span class="post-category">Главная статья</span>
+                    <h2 class="featured-title">10 скрытых жемчужин Юго-Восточной Азии</h2>
+                    <p class="featured-excerpt">Открываем места, которых нет в туристических путеводителях. Уединенные пляжи, древние храмы и местная кухня, которая изменит ваше представление о гастрономии.</p>
+                    <div class="post-meta">
+                        <span class="author">Мария Иванова</span>
+                        <span class="date">15 декабря 2024</span>
+                        <span class="read-time">8 мин чтения</span>
+                    </div>
+                    <a href="#post1" class="btn-primary">Читать статью</a>
+                </div>
+                <div class="featured-image">
+                    <div class="image-placeholder" style="background-image: url('https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?ixlib=rb-4.0.3&w=800')"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="blog-categories">
+        <div class="container">
+            <h2 class="section-title">Категории статей</h2>
+            <div class="categories-grid">
+                <a href="#tips" class="category-card">
+                    <div class="category-icon">💡</div>
+                    <h3>Советы</h3>
+                    <p>Практические рекомендации для путешественников</p>
+                    <span class="post-count">24 статьи</span>
+                </a>
+                <a href="#stories" class="category-card">
+                    <div class="category-icon">📖</div>
+                    <h3>Истории</h3>
+                    <p>Реальные истории из путешествий</p>
+                    <span class="post-count">18 статей</span>
+                </a>
+                <a href="#guides" class="category-card">
+                    <div class="category-icon">🗺️</div>
+                    <h3>Гайды</h3>
+                    <p>Подробные путеводители по странам</p>
+                    <span class="post-count">32 статьи</span>
+                </a>
+                <a href="#food" class="category-card">
+                    <div class="category-icon">🍜</div>
+                    <h3>Гастрономия</h3>
+                    <p>Кулинарные открытия в путешествиях</p>
+                    <span class="post-count">15 статей</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="blog-posts">
+        <div class="container">
+            <h2 class="section-title">Последние статьи</h2>
+            <div class="posts-grid">
+                <article class="post-card" id="post1">
+                    <div class="post-image">
+                        <img src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?ixlib=rb-4.0.3" alt="Юго-Восточная Азия">
+                        <span class="post-category">Гайды</span>
+                    </div>
+                    <div class="post-content">
+                        <h3 class="post-title">10 скрытых жемчужин Юго-Восточной Азии</h3>
+                        <p class="post-excerpt">Открываем места, которых нет в туристических путеводителях. Уединенные пляжи, древние храмы и местная кухня...</p>
+                        <div class="post-meta">
+                            <span class="author">Мария Иванова</span>
+                            <span class="date">15.12.2024</span>
+                            <span class="read-time">8 мин</span>
+                        </div>
+                        <a href="https://www.reis.no/ru/2024/03/10-skjulte-perler-du-ma-besoke-nar-du-er-i-thailand/" class="read-more">Читать далее →</a>
+                    </div>
+                </article>
+
+                <article class="post-card">
+                    <div class="post-image">
+                        <img src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?ixlib=rb-4.0.3" alt="Бюджетное путешествие">
+                        <span class="post-category">Советы</span>
+                    </div>
+                    <div class="post-content">
+                        <h3 class="post-title">Как путешествовать по Европе с бюджетом 50 000 рублей</h3>
+                        <p class="post-excerpt">Проверенные лайфхаки для экономии на перелетах, жилье и питании без потери качества отдыха...</p>
+                        <div class="post-meta">
+                            <span class="author">Алексей Петров</span>
+                            <span class="date">10.12.2024</span>
+                            <span class="read-time">6 мин</span>
+                        </div>
+                        <a href="https://howtrip.ru/sezdit-v-evropu-deshevo-10-lajfhakov-byudzhetnyh-puteshestvij/" class="read-more">Читать далее →</a>
+                    </div>
+                </article>
+
+                <article class="post-card">
+                    <div class="post-image">
+                        <img src="https://images.unsplash.com/photo-1539635278303-d4002c07eae3?ixlib=rb-4.0.3" alt="Японская кухня">
+                        <span class="post-category">Гастрономия</span>
+                    </div>
+                    <div class="post-content">
+                        <h3 class="post-title">Гастрономическое путешествие по Японии: не только суши</h3>
+                        <p class="post-excerpt">Открываем настоящую японскую кухню - от уличной еды в Осаке до изысканных ресторанов Токио...</p>
+                        <div class="post-meta">
+                            <span class="author">Анна Смирнова</span>
+                            <span class="date">05.12.2024</span>
+                            <span class="read-time">10 мин</span>
+                        </div>
+                        <a href="https://niyama.ru/about/blog/gastronomicheskie_tury_i_puteshestviya_po_yaponii_luchshie_marshruty_i_mesta_dlya_poseshcheniya/" class="read-more">Читать далее →</a>
+                    </div>
+                </article>
+
+                <article class="post-card">
+                    <div class="post-image">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3" alt="Северное сияние">
+                        <span class="post-category">Истории</span>
+                    </div>
+                    <div class="post-content">
+                        <h3 class="post-title">В погоне за северным сиянием: неделя в Исландии</h3>
+                        <p class="post-excerpt">Личный опыт охоты за авророй бореалис и незабываемые приключения в стране льдов и огня...</p>
+                        <div class="post-meta">
+                            <span class="author">Дмитрий Козлов</span>
+                            <span class="date">28.11.2024</span>
+                            <span class="read-time">12 мин</span>
+                        </div>
+                        <a href="https://guidetoiceland.is/ru/severnoe-sijanie/severnoe-sijanie-v-islandii" class="read-more">Читать далее →</a>
+                    </div>
+                </article>
+
+                <article class="post-card">
+                    <div class="post-image">
+                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3" alt="Фотосъемка">
+                        <span class="post-category">Советы</span>
+                    </div>
+                    <div class="post-content">
+                        <h3 class="post-title">Как делать профессиональные travel-фото на смартфон</h3>
+                        <p class="post-excerpt">Простые техники и ракурсы для создания потрясающих фотографий в путешествиях без дорогой техники...</p>
+                        <div class="post-meta">
+                            <span class="author">Ольга Новикова</span>
+                            <span class="date">20.11.2024</span>
+                            <span class="read-time">5 мин</span>
+                        </div>
+                        <a href="https://fotogora.ru/kak-delat-vpechatlyayuschie-trevel-fotografii-sovety-zhoel-santos/" class="read-more">Читать далее →</a>
+                    </div>
+                </article>
+
+                <article class="post-card">
+                    <div class="post-image">
+                        <img src="https://images.unsplash.com/photo-1539635278303-d4002c07eae3?ixlib=rb-4.0.3" alt="Семейный отдых">
+                        <span class="post-category">Гайды</span>
+                    </div>
+                    <div class="post-content">
+                        <h3 class="post-title">Лучшие направления для семейного отдыха с детьми</h3>
+                        <p class="post-excerpt">Подборка стран и курортов, где будет комфортно и интересно путешественникам всех возрастов...</p>
+                        <div class="post-meta">
+                            <span class="author">Ирина Волкова</span>
+                            <span class="date">15.11.2024</span>
+                            <span class="read-time">7 мин</span>
+                        </div>
+                        <a href="https://www.tripadvisor.ru/HotelsList-Obzor-Family_friendly-Resort-zfp16330313.html" class="read-more">Читать далее →</a>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="load-more-container">
+                <button class="btn-secondary load-more-btn">Загрузить еще</button>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <div class="logo">🌍</div>
+                        <span class="brand-name">Путешествия мечты</span>
+                    </div>
+                    <p>Индивидуальные приключения, которые начинаются с мечты</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p>📞 +7 (929) 329-74-76</p>
+                    <p>✉️ info@dreamtravel.ru</p>
+                    <p>📍 Барнаул, ул. Комсомольская,100</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Разделы</h4>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="index.html#tours">Туры</a></li>
+                        <li><a href="blog.html">Блог</a></li>
+                        <li><a href="index.html#about">О нас</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Путешествия мечты. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="blog.js"></script>
+</body>
+</html>

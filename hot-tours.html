@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Горящие туры</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="hot-tours.css">
+   
+</head>
+<body>
+    <header class="header">
+    <nav class="nav">
+        <div class="nav-brand">
+            <div class="logo">🌍</div>
+            <span class="brand-name">Путешествия мечты</span>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link">Главная</a></li>
+            <li><a href="individual-tours.html" class="nav-link">Индив. туры</a></li>
+            <li><a href="group-tours.html" class="nav-link">Групп. туры</a></li>
+            <li><a href="hot-tours.html" class="nav-link">Горящие</a></li>
+            <li><a href="premium.html" class="nav-link">Премиум</a></li>
+            <li><a href="visa.html" class="nav-link">Виза</a></li>
+            <li><a href="blog.html" class="nav-link">Блог</a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+</header>
+
+    <section class="hot-hero">
+        <div class="container">
+            <h1>Горящие туры</h1>
+            <p class="hero-subtitle">Скидки до 50% на путешествия вашей мечты</p>
+            <div class="countdown-timer">
+                <p>До конца акции осталось:</p>
+                <div class="timer-numbers">
+                    <div class="timer-unit">
+                        <div id="hours">14</div>
+                        <div class="timer-label">часов</div>
+                    </div>
+                    <div class="timer-unit">
+                        <div id="minutes">00</div>
+                        <div class="timer-label">минут</div>
+                    </div>
+                    <div class="timer-unit">
+                        <div id="seconds">00</div>
+                        <div class="timer-label">секунд</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="tours">
+        <div class="container">
+            <h2 class="section-title">Горящие предложения</h2>
+            
+            <div class="urgency-banner">
+                <h3>⚡ Срочно! Ограниченное количество мест</h3>
+                <p>Эти туры могут исчезнуть в любой момент. Бронируйте сейчас!</p>
+            </div>
+
+            <div class="hot-tours-grid">
+                
+                <div class="hot-tour-card">
+                    <div class="hot-badge">-35%</div>
+                    <div class="tour-image" style="background-image: url('https://images.unsplash.com/photo-1539635278303-d4002c07eae3?ixlib=rb-4.0.3&w=600')"></div>
+                    <div class="tour-content">
+                        <h3>Тайланд, Пхукет</h3>
+                        <p>7 ночей, отель 4* с завтраками</p>
+                        
+                        <div class="tour-comparison">
+                            <div>
+                                <div class="old-price">85 000 ₽</div>
+                                <div class="new-price">55 250 ₽</div>
+                            </div>
+                            <div class="savings">Экономия 29 750 ₽</div>
+                        </div>
+
+                        <div class="tour-meta">
+                            <span>📅 Вылет: завтра</span>
+                            <span>✈️ Прямой рейс</span>
+                        </div>
+
+                        <div class="urgency-banner">
+                            <strong>Осталось 2 места!</strong>
+                        </div>
+
+                        <button class="btn-primary" style="width: 100%; margin-top: 1rem; background: #ff4757;">Срочно забронировать</button>
+                    </div>
+                </div>
+
+                <div class="hot-tour-card">
+                    <div class="hot-badge">-40%</div>
+                    <div class="tour-image" style="background-image: url('https://images.unsplash.com/photo-1506929562872-bb421503ef21?ixlib=rb-4.0.3&w=600')"></div>
+                    <div class="tour-content">
+                        <h3>Египет, Шарм-эль-Шейх</h3>
+                        <p>10 ночей, все включено 5*</p>
+                        
+                        <div class="tour-comparison">
+                            <div>
+                                <div class="old-price">65 000 ₽</div>
+                                <div class="new-price">39 000 ₽</div>
+                            </div>
+                            <div class="savings">Экономия 26 000 ₽</div>
+                        </div>
+
+                        <div class="tour-meta">
+                            <span>📅 Вылет: послезавтра</span>
+                            <span>✈️ Чартерный рейс</span>
+                        </div>
+
+                        <div class="urgency-banner">
+                            <strong>Осталось 5 мест!</strong>
+                        </div>
+
+                        <button class="btn-primary" style="width: 100%; margin-top: 1rem; background: #ff4757;">Срочно забронировать</button>
+                    </div>
+                </div>
+
+                <div class="hot-tour-card">
+                    <div class="hot-badge">-25%</div>
+                    <div class="tour-image" style="background-image: url('https://images.unsplash.com/photo-1515542622106-78bda8ba0e5b?ixlib=rb-4.0.3&w=600')"></div>
+                    <div class="tour-content">
+                        <h3>Италия, Рим</h3>
+                        <p>5 ночей, отель 3* в центре</p>
+                        
+                        <div class="tour-comparison">
+                            <div>
+                                <div class="old-price">45 000 ₽</div>
+                                <div class="new-price">33 750 ₽</div>
+                            </div>
+                            <div class="savings">Экономия 11 250 ₽</div>
+                        </div>
+
+                        <div class="tour-meta">
+                            <span>📅 Вылет: через 3 дня</span>
+                            <span>✈️ Регулярный рейс</span>
+                        </div>
+
+                        <div class="urgency-banner">
+                            <strong>Осталось 3 места!</strong>
+                        </div>
+
+                        <button class="btn-primary" style="width: 100%; margin-top: 1rem; background: #ff4757;">Срочно забронировать</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="advantages">
+        <div class="container">
+            <h2 class="section-title">Почему горящие туры выгодны?</h2>
+            <div class="advantages-grid">
+                <div class="advantage-card">
+                    <div class="advantage-icon">💰</div>
+                    <h3>Большие скидки</h3>
+                    <p>Экономия до 50% от первоначальной стоимости</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">⚡</div>
+                    <h3>Быстрый вылет</h3>
+                    <p>Отправление в ближайшие даты без долгого ожидания</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">🎯</div>
+                    <h3>Готовые решения</h3>
+                    <p>Все уже организовано: отели, перелеты, трансферы</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">📱</div>
+                    <h3>Мгновенное бронирование</h3>
+                    <p>Подтверждение брони в течение 1 часа</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <div class="logo">🌍</div>
+                        <span class="brand-name">Путешествия мечты</span>
+                    </div>
+                    <p>Индивидуальные приключения, которые начинаются с мечты</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p>📞 +7 (929) 329-74-76</p>
+                    <p>✉️ info@dreamtravel.ru</p>
+                    <p>📍 Барнаул, ул. Комсомольская,100</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Услуги</h4>
+                    <ul>
+                        <li><a href="individual-tours.html">Индивидуальные туры</a></li>
+                        <li><a href="group-tours.html">Групповые туры</a></li>
+                        <li><a href="hot-tours.html">Горящие туры</a></li>
+                        <li><a href="premium.html">Премиум отдых</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Путешествия мечты. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function updateCountdown() {
+            const hoursElement = document.getElementById('hours');
+            const minutesElement = document.getElementById('minutes');
+            const secondsElement = document.getElementById('seconds');
+            
+            let hours = parseInt(hoursElement.textContent);
+            let minutes = parseInt(minutesElement.textContent);
+            let seconds = parseInt(secondsElement.textContent);
+            
+            seconds--;
+            
+            if (seconds < 0) {
+                seconds = 59;
+                minutes--;
+            }
+            
+            if (minutes < 0) {
+                minutes = 59;
+                hours--;
+            }
+            
+            if (hours < 0) {
+                hours = 24;
+                minutes = 0;
+                seconds = 0;
+            }
+            
+            hoursElement.textContent = hours.toString().padStart(2, '0');
+            minutesElement.textContent = minutes.toString().padStart(2, '0');
+            secondsElement.textContent = seconds.toString().padStart(2, '0');
+        }
+        
+        setInterval(updateCountdown, 1000);
+    </script>
+    <script src="script.js"></script>
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button class="modal-close">&times;</button>
+                <h3 id="modalTourName">Бронирование горящего тура</h3>
+                <div class="modal-tour-price" id="modalTourPrice">0 ₽</div>
+                <div id="modalTourDuration">0 дней</div>
+            </div>
+            <div class="modal-body">
+                <div id="bookingForm">
+                    <form class="booking-form">
+                        <div class="form-group">
+                            <input type="text" id="premium-name" name="name" required placeholder="Ваше имя">
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="premium-phone" name="phone" required placeholder="Ваш номер телефона">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="bookingEmail" name="email" required placeholder="your@email.com">
+                        </div>
+                        <div class="form-group">
+                            <select id="bookingPersons" required>
+                                <option value="1" selected>1 человек</option>
+                                <option value="2">2 человека</option>
+                                <option value="3">3 человека</option>
+                                <option value="4">4 человека</option>
+                            </select>
+                        </div>
+                        
+                        <div class="booking-summary">
+                            <div class="booking-details">
+                                <div class="booking-detail">
+                                    <div class="label">Тур</div>
+                                    <div class="value" id="summaryTour">—</div>
+                                </div>
+                                <div class="booking-detail">
+                                    <div class="label">Количество</div>
+                                    <div class="value" id="summaryPersons">1 чел.</div>
+                                </div>
+                                <div class="booking-detail">
+                                    <div class="label">Стоимость</div>
+                                    <div class="value" id="summaryPrice">0 ₽</div>
+                                </div>
+                                <div class="booking-detail">
+                                    <div class="label">Продолжительность</div>
+                                    
+                                    <div class="value" id="summaryDuration">0 дней</div>
+                                </div>
+                            </div>
+                            <div class="booking-total">
+                                Итого: <span id="bookingTotal">0 ₽</span>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary" style="width: 100%; padding: 15px; font-size: 1.1rem; background: #ff4757;">
+                            🔥 Срочно забронировать
+                        </button>
+                    </form>
+                </div>
+                
+                <div id="bookingSuccess" class="booking-success" style="display: none;">
+                    <div class="booking-success-icon">🎉</div>
+                    <h3>Горящий тур забронирован!</h3>
+                    <p>Мы свяжемся с вами в течение 15 минут для подтверждения бронирования.</p>
+                    <button class="btn-primary" onclick="closeBookingModal()" style="background: #ff4757;">Отлично!</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="hot-tours.js"></script>
+</body>
+</body>
+</html>
